@@ -1,6 +1,12 @@
 <?php
 require_once "connection.php";
 
+// Public sign-up is allowed only on a new install, to create the first admin.
+// After that, only a logged-in admin can add another one.
+if ($conn->query("SELECT 1 FROM admin LIMIT 1")->num_rows > 0) {
+  require_once "auth.php";
+}
+
 // Define variables to store user input
 $name = $email = $username = $password = $confirmPassword = "";
 $error_message = "";
@@ -33,8 +39,6 @@ if (isset($_POST['submit'])) {
     header("Location: index.php");
     exit();
   }
-
-  $stmt->close();
 }
 
 // Close the database connection

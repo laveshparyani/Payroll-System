@@ -132,12 +132,6 @@ if (isset($_SESSION['login_error'])) {
     background-color: #111;
   }
 
-  .signup-link {
-    text-align: center;
-    margin-top: 20px;
-    color: #333;
-  }
-
   .error-message {
     color: red;
     margin-top: 10px;
@@ -202,8 +196,6 @@ if (isset($_SESSION['login_error'])) {
           <div class="error-message"><?php echo htmlspecialchars($error_message); ?></div>
         <?php } ?>
 
-        <div class="signup-link"> Don't have an account? <a href="signup.php">Sign Up</a>
-        </div>
     
     </div>
   </div>

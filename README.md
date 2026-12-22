@@ -15,7 +15,7 @@ A web-based **Payroll Management System** built with PHP and MySQL. It lets an a
 
 | Area | What you can do |
 |------|-----------------|
-| **Authentication** | Admin sign up, log in, and log out |
+| **Authentication** | Log in and log out; new admins are added by a logged-in admin |
 | **Company management** | Add, view, edit, and delete companies |
 | **Employee management** | Add, view, edit, and delete employees, linked to a company |
 | **Designation details** | View pay grades per company (per-hour, per-month, and OT rates) |
@@ -52,7 +52,7 @@ The full schema lives in [`database/payroll.sql`](database/payroll.sql).
 2. **Create the database:** open phpMyAdmin, then import [`database/payroll.sql`](database/payroll.sql). It creates the `Payroll` database and all tables.
 3. **Check the connection settings** in `connection.php` (defaults: host `localhost`, user `root`, empty password, database `Payroll`).
 4. **Start Apache + MySQL** in the XAMPP control panel.
-5. **Open** `http://localhost/Payroll-System/index.php`, then sign up an admin account and log in.
+5. **Create the first admin** at `http://localhost/Payroll-System/signup.php`, then log in at `index.php`. After that, `signup.php` works only for a logged-in admin.
 
 ## Project structure
 
